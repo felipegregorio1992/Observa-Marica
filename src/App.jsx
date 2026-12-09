@@ -2,7 +2,7 @@ import React from 'react'
 import { Routes, Route, Navigate } from 'react-router-dom'
 import Layout from './components/Layout'
 import Panorama from './pages/Panorama'
-import Noticias from './pages/Noticias'
+// import Noticias from './pages/Noticias'
 import Cultura from './pages/Cultura'
 import Turismo from './pages/Turismo'
 import Calendario from './pages/Calendario'
@@ -18,7 +18,7 @@ export default function App() {
       <Route path="/" element={<Layout />}>
         <Route index element={<Navigate to="/panorama" replace />} />
         <Route path="panorama" element={<Panorama />} />
-        <Route path="noticias" element={<Noticias />} />
+        {/* <Route path="noticias" element={<Noticias />} /> */}
         <Route path="cultura" element={<Cultura />} />
         <Route path="turismo" element={<Turismo />} />
         <Route path="calendario" element={<Calendario />} />

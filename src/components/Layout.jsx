@@ -54,7 +54,7 @@ export default function Layout() {
             <NavItem to="/panorama"         label={SECOES.panorama[0]}         onClick={fechar} />
             <NavItem to="/cultura"          label={SECOES.cultura[0]}          onClick={fechar} />
             <NavItem to="/calendario"       label={SECOES.calendario[0]}       onClick={fechar} />
-            <NavItem to="/noticias"         label={SECOES.noticias[0]}         onClick={fechar} />
+            {/* <NavItem to="/noticias"         label={SECOES.noticias[0]}         onClick={fechar} /> */}
             <NavItem to="/equipamentos"     label={SECOES.equipamentos[0]}     onClick={fechar} />
             <NavItem to="/sustentabilidade" label={SECOES.sustentabilidade[0]} onClick={fechar} />
             <NavItem to="/fontes"     label={SECOES.fontes[0]}     onClick={fechar} />

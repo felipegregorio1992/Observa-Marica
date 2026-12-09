@@ -155,7 +155,7 @@ export default function Panorama() {
               </div>
             </article>
           ))}
-          <Link className="mais" to="/noticias">Consultar publicações</Link>
+          {/* <Link className="mais" to="/noticias">Consultar publicações</Link> */}
         </Painel>
       </div>
 
